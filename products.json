@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "category": "sunglasses",
+    "name": "NEO-MONSTER 01",
+    "desc": "플랫한 프론트 라인과 볼드한 아세테이트 템플이 돋보이는 스퀘어 랩어라운드 아이웨어",
+    "price": "₩320,000",
+    "image": "./img/sunglasses1.jpeg"
+  },
+  {
+    "id": 2,
+    "category": "sunglasses",
+    "name": "MATTE CYBER GOGGLE",
+    "desc": "곡선형 메탈 바디와 딥블랙 리플렉션 렌즈가 탑재된 하이엔드 테크니컬 고글",
+    "price": "₩289,000",
+    "image": "./img/sunglasses2.jpeg"
+  },
+  {
+    "id": 3,
+    "category": "hat",
+    "name": "RAW EMBROIDERY SNAPBACK",
+    "desc": "단단한 수평 일자 챙 구조에 볼륨감 있는 볼드 타이포그래피 자수가 새겨진 스냅백",
+    "price": "₩85,000",
+    "image": "./img/hat1.jpg"
+  },
+  {
+    "id": 4,
+    "category": "hat",
+    "name": "STEALTH LASER HAT",
+    "desc": "스트릿 헤리티지 핏의 일자 챙 구조와 아방가르드 네온 블루 스티치가 가미된 레어 모자",
+    "price": "₩92,000",
+    "image": "./img/hat2.jpeg"
+  }
+]

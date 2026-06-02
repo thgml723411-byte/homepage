@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NS ARCHIVE</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+</head>
+<body>
+
+<!-- 고정형 프런트 헤더 바 -->
+<header>
+    <div class="logo" onclick="switchView('home')">NS ARCHIVE</div>
+    <nav>
+        <button class="nav-btn active" onclick="switchView('home', this)">홈</button>
+        <button class="nav-btn" onclick="switchView('products', this)">상품보기</button>
+        <button class="nav-btn" onclick="switchView('story', this)">브랜드 스토리</button>
+        <button class="nav-btn" onclick="switchView('location', this)">오시는길</button>
+    </nav>
+    <div class="live-info" id="live-clock">DAT_LOADING...</div>
+</header>
+
+<!-- 중앙 타깃 메인 뷰포트 -->
+<main>
+    
+    <!-- [서브메뉴 1] 홈 - 글자를 빼고 조명 효과만 꽉 채운 메인 배너 섹션 -->
+    <section id="home-view" class="glass-panel">
+        <div class="main-banner">
+            <div class="banner-text">
+                <span class="banner-tag">PROJECT // 01 FLUID SYSTEM</span>
+                <h1 class="main-logo-large">MATTE TONE,<br>PURE CONTOUR.</h1>
+                <p class="banner-desc">정제되지 않은 날것의 텍스처와 미니멀한 라인의 만남. 사람의 안면 곡선을 부드럽고 시크하게 감싸는 볼드 랩어라운드 아이웨어 컬렉션과 완벽한 수평의 일자챙으로 구조적인 실루엣을 완성하는 헤리티지 자수 스냅백 기어를 선보입니다.</p>
+            </div>
+            <div class="banner-graphic-wrap">
+                <!-- 💡 [수정 핵심] 글자를 완전히 제외하고 공간 전체를 깊은 음영과 빛줄기로만 가득 채운 순수 아트월 디자인 -->
+                <div class="artwork-wall">
+                    <div class="light-core"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [서브메뉴 2] 상품보기 -->
+    <section id="products-view" class="glass-panel" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 25px; border-bottom: 1px solid var(--border-light); padding-bottom: 15px;">
+            <h2 style="font-size: 20px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">Product Archive</h2>
+            <span style="font-size: 12px; color: var(--text-muted); font-family: monospace;">[ SELECTED ITEMS ]</span>
+        </div>
+        <div class="product-grid" id="product-list">
+            <!-- main.js가 내부 상품 구동 카드를 자동으로 바인딩해 넣습니다 -->
+        </div>
+    </section>
+
+    <!-- [서브메뉴 3] 브랜드 스토리 -->
+    <section id="story-view" class="glass-panel" style="display: none;">
+        <div class="story-content">
+            <h2 style="font-size: 20px; font-weight: 800; text-transform: uppercase; margin-bottom: 30px; letter-spacing: 1px;">Brand Ethos</h2>
+            <h3>공간과 오브제의 미학적 대비</h3>
+            <p>우리는 인위적인 화려함을 지양하고, 매트한 미색의 배경 위에서 가장 본질적인 형태를 드러내는 오브제의 균형을 연구합니다. <span class="story-accent">NS ARCHIVE</span>는 구조적인 아이웨어와 정교한 입체 자수가 놓인 일자챙 기어를 통해, 시크하고 묵직한 스트릿 클래식을 제안합니다.</p>
+        </div>
+    </section>
+
+    <!-- [서브메뉴 4] 오시는길 -->
+    <section id="location-view" class="glass-panel" style="display: none;">
+        <h2 style="font-size: 20px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px;">Flagship Showroom</h2>
+        <p style="margin-top: 15px; font-size: 14px; color: var(--text-muted);">NS ARCHIVE의 오프라인 공간에서 감도 높은 아카이브 피스들을 직접 경험해 보세요.</p>
+        <p style="font-weight: 700; margin-top: 10px; font-size: 14px; color: var(--text-main);">📍 서울 강남구 도산대로 플래그십 스토어</p>
+        
+        <div id="map-container" style="display: flex; flex-direction:column; align-items:center; justify-content:center;">
+            <p style="margin-bottom: 5px; font-size: 12px; font-weight: bold; letter-spacing: 1px; color: var(--text-muted);">[ KAKAO MAP COMPONENT ]</p>
+            <button class="map-btn" onclick="openKakaoMapWeb()">카카오맵으로 길찾기</button>
+        </div>
+    </section>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
